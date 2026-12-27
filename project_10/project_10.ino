@@ -21,7 +21,7 @@ void loop() {
     if(switchState == LOW) {
       reply = random(9);
       lcd.clear();
-      lcd.print("Thinking...");
+      lcd.print("Thinking..."); //added this aspect so that the tilt isn't so sensitive - otherwise the reply is re-generating constantly
       delay(2000);
       lcd.clear();
       lcd.setCursor(0,0);
